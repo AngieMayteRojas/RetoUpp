@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/campus1">
+
+
+    <TextView
+        android:id="@+id/txtTitulo2"
+        android:layout_width="237dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="240dp"
+        android:fontFamily="@font/estilo2"
+        android:text="¿Estas listo para conocernos?"
+        android:textColor="#020105"
+        android:textSize="25sp" />
+
+    <TextView
+        android:id="@+id/titulo"
+        android:layout_width="361dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:fontFamily="@font/estilo3"
+        android:text="Reto UPPue"
+        android:textColor="#3134AB"
+        android:textSize="70sp" />
+
+
+
+    <Button
+        android:id="@+id/btnsig"
+        android:layout_width="165dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="100dp"
+        android:layout_marginTop="380dp"
+        android:text="Iniciar"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:backgroundTint="#8A2BE2" />
+
+</FrameLayout>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/drawable/btn_cartoon_azul.xml -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Sombra / base gris -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#AAAAAA" />
+            <size android:width="56dp" android:height="56dp" />
+        </shape>
+    </item>
+
+    <!-- Cuerpo principal azul -->
+    <item
+        android:bottom="3dp"
+        android:left="1dp"
+        android:right="1dp">
+        <shape android:shape="oval">
+            <solid android:color="#1E88E5" />
+        </shape>
+    </item>
+
+    <!-- Brillo superior blanco -->
+    <item
+        android:bottom="28dp"
+        android:left="6dp"
+        android:right="6dp"
+        android:top="5dp">
+        <shape android:shape="oval">
+            <solid android:color="#44FFFFFF" />
+        </shape>
+    </item>
+
+</layer-list>

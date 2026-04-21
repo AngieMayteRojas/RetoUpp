@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/edificio1">
+
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="237dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="150dp"
+        android:fontFamily="@font/estilo2"
+        android:text="Selecciona tu avatar"
+        android:textColor="#4C1187"
+        android:textSize="25sp" />
+
+    <ImageView
+        android:id="@+id/imgSeleccionado"
+        android:layout_width="97dp"
+        android:layout_height="113dp"
+        android:layout_marginStart="130dp"
+        android:layout_marginTop="200dp"
+        android:src="@drawable/juanchito" />
+
+    <!-- CARD JUANCHITO -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardJuanchito"
+        android:layout_width="118dp"
+        android:layout_height="123dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="400dp"
+        card_view:cardBackgroundColor="#2E2A47"
+        card_view:cardCornerRadius="12dp"
+        card_view:cardElevation="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="123dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/juanchito" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="27dp"
+                android:text="JUANCHITO"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- CARD POLI -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardPoli"
+        android:layout_width="111dp"
+        android:layout_height="124dp"
+        android:layout_marginStart="200dp"
+        android:layout_marginTop="400dp"
+        card_view:cardBackgroundColor="#2E2A47"
+        card_view:cardCornerRadius="12dp"
+        card_view:cardElevation="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/juanchita" />
+
+            <TextView
+                android:layout_width="39dp"
+                android:layout_height="wrap_content"
+                android:text="POLI"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <ImageView
+        android:id="@+id/btnContinuar"
+        android:layout_width="106dp"
+        android:layout_height="79dp"
+        android:layout_marginStart="210dp"
+        android:layout_marginTop="650dp"
+        android:background="@drawable/siguiente" />
+
+</FrameLayout>

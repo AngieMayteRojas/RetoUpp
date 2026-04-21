@@ -1,0 +1,43 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/campus1">
+
+
+    <TextView
+        android:layout_width="212dp"
+        android:layout_height="58dp"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="-150dp"
+        android:layout_marginBottom="20dp"
+        android:fontFamily="@font/estilo2"
+        android:text="Redes Sociales"
+        android:textSize="30sp" />
+
+    <ImageView
+        android:id="@+id/btnFacebook"
+        android:layout_width="122dp"
+        android:layout_height="102dp"
+        android:layout_margin="10dp"
+        android:src="@drawable/face" />
+
+    <!-- Instagram -->
+    <ImageView
+        android:id="@+id/btnInstagram"
+        android:layout_width="99dp"
+        android:layout_height="95dp"
+        android:layout_margin="10dp"
+        android:src="@drawable/insta" />
+
+    <ImageView
+        android:id="@+id/btnCorreo"
+        android:layout_width="99dp"
+        android:layout_height="95dp"
+        android:layout_margin="10dp"
+        android:src="@drawable/correo" />
+
+
+</LinearLayout>

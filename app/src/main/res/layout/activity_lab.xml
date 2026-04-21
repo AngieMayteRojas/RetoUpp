@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Imagen -->
+
+    <!-- ZONAS -->
+
+    <ImageView
+        android:id="@+id/imgEscena"
+        android:layout_width="match_parent"
+        android:layout_height="834dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/escena" />
+
+    <View
+        android:id="@+id/zona1"
+        android:layout_width="40dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="240dp"
+        android:background="@android:color/transparent" />
+
+    <View
+        android:id="@+id/zona2"
+        android:layout_width="49dp"
+        android:layout_height="45dp"
+        android:layout_gravity="end"
+        android:layout_marginTop="155dp"
+        android:layout_marginEnd="2dp"
+        android:background="@android:color/transparent" />
+
+    <View
+        android:id="@+id/zona3"
+        android:layout_width="42dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="7dp"
+        android:layout_marginTop="410dp"
+        android:background="@android:color/transparent" />
+
+    <View
+        android:id="@+id/zona4"
+        android:layout_width="44dp"
+        android:layout_height="39dp"
+        android:layout_gravity="end"
+        android:layout_marginTop="390dp"
+        android:layout_marginEnd="76dp"
+        android:background="@android:color/transparent" />
+
+    <View
+        android:id="@+id/zona5"
+        android:layout_width="40dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="58dp"
+        android:layout_marginTop="540dp"
+        android:background="@android:color/transparent" />
+
+    <View
+        android:id="@+id/zona6"
+        android:layout_width="47dp"
+        android:layout_height="43dp"
+        android:layout_gravity="end"
+        android:layout_marginTop="490dp"
+        android:layout_marginEnd="130dp"
+        android:background="@android:color/transparent" />
+
+    <!-- UI -->
+    <TextView
+        android:id="@+id/txtPuntos"
+        android:layout_width="116dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="29dp"
+        android:fontFamily="@font/estilo2"
+        android:text="Puntos: 0"
+        android:textColor="@color/black"
+        android:textSize="30sp" />
+
+    <TextView
+        android:id="@+id/txtVidas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="❤️❤️❤️"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"
+        android:layout_gravity="end"
+        android:layout_margin="16dp"/>
+
+</FrameLayout>
